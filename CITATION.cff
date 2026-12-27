@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite this version when using the paper, programs or search results."
+title: "The monochromatic no-three-in-line number of the 24 × 24 grid"
+type: software
+license: MIT
+authors:
+  - family-names: "Löbbecke"
+    given-names: Robin
+version: "1.0.0"
+date-released: "2026-12-27"
+repository-code: "https://github.com/robin1409/checkerboard-no-three-in-line-24"
+url: "https://github.com/robin1409/checkerboard-no-three-in-line-24"
+abstract: >-
+  The maximum number of points of one colour on a 24 by 24 checkerboard
+  with no three collinear is 36. Translated line weights reduce the
+  exclusion of 37 points to 1,858 cases. Two C17 programs exhaust these
+  cases using the same branching rule and different geometric
+  representations. The archive includes the paper, source code, complete
+  per-case results and a Lean proof of the weight lemma. The MIT
+  licence covers the author's software. The author's paper, explanatory
+  text, illustration and results are under CC BY 4.0. See LICENSE.md.
+keywords:
+  - no-three-in-line
+  - discrete geometry
+  - lattice points
+  - exhaustive search
+  - computer-assisted proof

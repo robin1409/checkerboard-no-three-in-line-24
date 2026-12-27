@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 304 304" width="304" height="304" role="img">
+<title>Max Cohen’s 36-point construction on the even colour</title>
+<desc>The board has 24 rows and 24 columns. The origin is at the lower left. All 7140 triples have nonzero determinant.</desc>
+<rect width="304" height="304" fill="#ffffff" rx="8"/>
+<defs><pattern id="cells" width="24" height="24" x="8" y="8" patternUnits="userSpaceOnUse"><path fill="#d9e8e9" d="M12 0h12v12H12z M0 12h12v12H0z"/></pattern></defs>
+<rect x="8" y="8" width="288" height="288" fill="url(#cells)" stroke="#bed4d8"/>
+<g fill="#006d64">
+<circle cx="14" cy="122" r="4.65"/>
+<circle cx="26" cy="158" r="4.65"/>
+<circle cx="26" cy="110" r="4.65"/>
+<circle cx="38" cy="242" r="4.65"/>
+<circle cx="38" cy="50" r="4.65"/>
+<circle cx="50" cy="206" r="4.65"/>
+<circle cx="50" cy="134" r="4.65"/>
+<circle cx="62" cy="290" r="4.65"/>
+<circle cx="62" cy="242" r="4.65"/>
+<circle cx="74" cy="86" r="4.65"/>
+<circle cx="74" cy="38" r="4.65"/>
+<circle cx="86" cy="266" r="4.65"/>
+<circle cx="86" cy="74" r="4.65"/>
+<circle cx="98" cy="14" r="4.65"/>
+<circle cx="122" cy="278" r="4.65"/>
+<circle cx="134" cy="266" r="4.65"/>
+<circle cx="134" cy="74" r="4.65"/>
+<circle cx="170" cy="110" r="4.65"/>
+<circle cx="182" cy="26" r="4.65"/>
+<circle cx="194" cy="254" r="4.65"/>
+<circle cx="194" cy="38" r="4.65"/>
+<circle cx="206" cy="170" r="4.65"/>
+<circle cx="206" cy="26" r="4.65"/>
+<circle cx="218" cy="278" r="4.65"/>
+<circle cx="218" cy="254" r="4.65"/>
+<circle cx="230" cy="218" r="4.65"/>
+<circle cx="242" cy="62" r="4.65"/>
+<circle cx="242" cy="14" r="4.65"/>
+<circle cx="254" cy="290" r="4.65"/>
+<circle cx="254" cy="122" r="4.65"/>
+<circle cx="266" cy="158" r="4.65"/>
+<circle cx="266" cy="62" r="4.65"/>
+<circle cx="278" cy="146" r="4.65"/>
+<circle cx="278" cy="50" r="4.65"/>
+<circle cx="290" cy="206" r="4.65"/>
+<circle cx="290" cy="182" r="4.65"/>
+</g>
+</svg>

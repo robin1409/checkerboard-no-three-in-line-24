@@ -1,0 +1,34 @@
+# C programs and compiler output
+/search
+/replay
+/audit
+/audit2
+*.o
+*.exe
+*.dSYM/
+
+# Local runs from VERIFY.md
+/inputs.txt
+/expected*.txt
+/small.txt
+/replay-small.txt
+/computed.txt
+/rebuilt.txt
+/sample*.txt
+/local.pdf
+
+# Python and Lean
+__pycache__/
+*.py[cod]
+.venv/
+.lake/
+*.olean
+*.olean.*
+*.ilean
+*.ir
+
+# Editors and local settings
+.DS_Store
+.vscode/
+.idea/
+.env
