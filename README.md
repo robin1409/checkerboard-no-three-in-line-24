@@ -2,7 +2,7 @@
 
 **Robin Löbbecke** · Version 1.0.0 · 27 December 2026
 
-[Read the paper](M24.pdf) · [Verification guide](VERIFY.md) · [All 1,858 results](results.txt) · [Citation](CITATION.cff)
+[Read the paper](M24.pdf) · [Verification guide](VERIFY.md) · [All 1,858 results](results.txt) · [Citation](CITATION.cff) · [DOI 10.5281/zenodo.25693897](https://doi.org/10.5281/zenodo.25693897)
 
 <img src="witness.svg" align="right" width="228" alt="Max Cohen’s 36-point construction on one colour of a 24 by 24 board">
 
