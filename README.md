@@ -1,0 +1,1 @@
+# -checkerboard-no-three-in-line-24
